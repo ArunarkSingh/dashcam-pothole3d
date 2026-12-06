@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+results/
+Claude outputs/
+*.zip
+*.npz
+*.mp4
+*.gif
+*.ply
+*.pkl
+.env
+!docs/*.jpg
+!docs/*.png

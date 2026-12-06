@@ -1,0 +1,8 @@
+numpy
+opencv-python
+pandas
+matplotlib
+tabulate
+huggingface_hub
+pytest
+# GPU parts (see README): torch (CUDA build), vggt, sam2
