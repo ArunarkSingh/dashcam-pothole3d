@@ -119,4 +119,5 @@ About 2 GB of data, and roughly an hour on a laptop GPU.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Author: Arunark Singh.
+Copyright (c) 2026 Arunark Singh. All rights reserved.
+The code is public to read. To use it in a product or project, contact me.
